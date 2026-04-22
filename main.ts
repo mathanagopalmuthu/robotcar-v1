@@ -5,9 +5,9 @@
 
 // ── Constants ────────────────────────────────────────────────
 let CM_PER_MS = 86 / 2000   // 86 cm in 2000 ms at DRIVE_SPEED — recalibrate if needed
-let DRIVE_SPEED = 50
+let DRIVE_SPEED = 60
 let TURN_SPEED = 70
-let SLOW_SPEED = 35
+let SLOW_SPEED = 50
 
 // ── State variables ──────────────────────────────────────────
 let dist = 0
@@ -69,7 +69,7 @@ input.onButtonPressed(Button.A, function () {
             basic.showIcon(IconNames.Skull)
             basic.pause(500)
 
-            driveRev(10)                   // Step 6: reverse 10 cm automatically
+            driveRev(20)                   // Step 6: reverse 10 cm automatically
             found = true
         } else {
             setMotor(SLOW_SPEED, SLOW_SPEED)   // creep forward slowly
@@ -173,7 +173,7 @@ function lineFollow() {
     R1 = maqueenPlusV2.readLineSensorState(maqueenPlusV2.MyEnumLineSensor.SensorR1)
     R2 = maqueenPlusV2.readLineSensorState(maqueenPlusV2.MyEnumLineSensor.SensorR2)
 
-    if (M == 1 && L1 == 0 && R1 == 0) {
+    if (  L1 == 0 && R1 == 0) {
         // Centred — straight ahead
         maqueenPlusV2.controlMotor(maqueenPlusV2.MyEnumMotor.LeftMotor,
             maqueenPlusV2.MyEnumDir.Forward, 30)
@@ -186,6 +186,18 @@ function lineFollow() {
             maqueenPlusV2.MyEnumDir.Forward, 80)
         maqueenPlusV2.controlMotor(maqueenPlusV2.MyEnumMotor.RightMotor,
             maqueenPlusV2.MyEnumDir.Forward, 20)
+    } else if ( R2 == 1) {
+        
+        maqueenPlusV2.controlMotor(maqueenPlusV2.MyEnumMotor.LeftMotor,
+            maqueenPlusV2.MyEnumDir.Forward, 80)
+        maqueenPlusV2.controlMotor(maqueenPlusV2.MyEnumMotor.RightMotor,
+            maqueenPlusV2.MyEnumDir.Forward, 0)
+    } else if (L2 == 1) {
+
+            maqueenPlusV2.controlMotor(maqueenPlusV2.MyEnumMotor.LeftMotor,
+                maqueenPlusV2.MyEnumDir.Forward, 0)
+            maqueenPlusV2.controlMotor(maqueenPlusV2.MyEnumMotor.RightMotor,
+                maqueenPlusV2.MyEnumDir.Forward, 80)
 
     } else if (M == 1 && L1 == 1) {
         // Drifting left — correct right
