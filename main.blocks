@@ -1,0 +1,5 @@
+<xml xmlns="https://developers.google.com/blockly/xml"><variables><variable id="yMTm4+1J~s/MMM/l{SGv">left</variable><variable id="9sM7I0S.BLooBSk3!|#]">right</variable><variable id="RIaj-n!6!L-m.b(FoBwO">DRIVE_SPEED</variable><variable id="CMbyJFR(n~/lp%l)d%RH">CM_PER_MS</variable><variable id="s0RpZ{0^,NG%Xdx28UTT">TURN_SPEED</variable><variable id="h6}lq^W/IS([Sf6(!qES">L2</variable><variable id="lUGGKYd`r_W#_}{)]cS_">L1</variable><variable id="tiR35$iTQGI-6zVb+rpo">M</variable><variable id="Z+1_LW$Z?jW,An`anN64">R1</variable><variable id="@4*K`tT}^pGJ;4=X2tKQ">R2</variable><variable id="B.A%5E8/GRKkQvRKH_//">found</variable><variable id="Vq9H)NPTR4m;.G2l6(MH">dist</variable><variable id="7-Dn/!UP[TumO~BbDn?#">SLOW_SPEED</variable><variable id="]27%UBItY0~+$:oYwQ6I">lapTimer</variable><variable id="*w~X8NmU-mnKtV!OAa8G">lapDuration</variable></variables><comment id="~q5-p}3(oPddV.3fjLpY" x="3105" y="1902" w="480" h="120">
+══════════════════════════════════════════════════════════════
+MAQUEEN PLUS V2 - FULL ASSIGNMENT SEQUENCE
+══════════════════════════════════════════════════════════════
+</comment></xml>
